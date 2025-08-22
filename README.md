@@ -1,2 +1,2 @@
 # research
-A compilation of research papers and potential talent to be hired.
+A compilation of research papers we all have to get familiar with.
